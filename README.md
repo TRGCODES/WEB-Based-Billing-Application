@@ -55,7 +55,7 @@ A **web-based billing application** built using **HTML, CSS, JavaScript, and Boo
 ├── WEB-Based-Billing-Application.html
 ```
 
-> Single-file architecture for easy deployment, portability, and academic evaluation.
+> Single-file architecture for easy deployment and portability.
 
 ---
 
